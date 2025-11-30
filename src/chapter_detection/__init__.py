@@ -1,0 +1,1 @@
+"""Chapter detection strategy implementations"""
